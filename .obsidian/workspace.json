@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Literature/faedah_184.md",
+                "file": "Literature/faedah_188.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "faedah_184"
+              "title": "faedah_188"
             }
           }
         ],
@@ -223,9 +223,13 @@
   },
   "active": "f0f53fd548990bd8",
   "lastOpenFiles": [
+    "Literature/faedah_188.md",
+    "Literature/faedah_187.md",
+    "MOC/MOC Thufan.md",
+    "Literature/faedah_186.md",
+    "Literature/faedah_185.md",
     "Literature/faedah_184.md",
     "Literature/faedah_183.md",
-    "MOC/MOC Thufan.md",
     "Literature/faedah_182.md",
     "Literature/faedah_180.md",
     "Literature/faedah_181.md",
@@ -248,10 +252,6 @@
     "Literature/faedah_02.md",
     "Literature/faedah_02_1.md",
     "Literature/faedah_179.md",
-    "Literature/faedah_178.md",
-    "Literature/faedah_177.md",
-    "Literature/faedah_176.md",
-    "Literature/faedah_171.md",
     "MOC"
   ]
 }

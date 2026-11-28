@@ -218,3 +218,7 @@
 216. [[faedah_182]] - Hafalkan ilmu supaya ilmu tidak mati.
 217. [[faedah_183]] - Sesungguhnya tujuan jihad adalah menegakkan ibadah.
 218. [[faedah_184]] - Barang siapa menegakkan jihad tetapi melalaikan ibadah maka ia telah berpegang pada wasilah dan meremehkan tujuan utama.
+219. [[faedah_185]] - Nasyid yang dapat menaikkan semangat mujahidin. 
+220. [[faedah_186]] - Jawaban membutuhkan ketegasan dan kejelasan darimu. Al-Quran tidak menjadikan suatu masalah untuk bisa ditawar diambil atau ditolak, tetapi menyajikannya dengan semua kejelasan tanpa keraguan maupun membingungkan.
+221. [[faedah_187]] - Mereka mampu membangun istana-istana megah dan membangun bumi dengan gedung-gedung meski demikian Al-Quran menamakan mereka dengan orang-orang yang berbuat kerusakan. 
+222. [[faedah_188]] - Kisah para Nabi dalam Al-Quran, andai kita ingin memberikan judul yang sesuai dengan benturan konflik dengan kaum mereka akan berjudul: Pergulatan antara manisfestasi kebendaan dengan prinsip-prinsip keagamaan.
