@@ -214,3 +214,7 @@
 212. [[faedah_178]] - Siapa yang meninggalkan shalat jumat dikarenakan udzur takut dan shalat dhuhur dia tidak mendapat dosa.
 213. [[faedah_179]] - Siapa yang meninggalkan shalat jamaah atau shalat jumat karena alasan udzur yang diterima syariat tidak ada dosa dan tetap mendapatkan keutamaan pahala shalat berjamaah.
 214. [[faedah_180]] - Pengungsi yang selalu berpindah-pindah tidak terkena wajib shalat jumat.
+215. [[faedah_181]] - Berbuka puasa demi menyelamatkan nyawa manusia hukumnya wajib.
+216. [[faedah_182]] - Hafalkan ilmu supaya ilmu tidak mati.
+217. [[faedah_183]] - Sesungguhnya tujuan jihad adalah menegakkan ibadah.
+218. [[faedah_184]] - Barang siapa menegakkan jihad tetapi melalaikan ibadah maka ia telah berpegang pada wasilah dan meremehkan tujuan utama.

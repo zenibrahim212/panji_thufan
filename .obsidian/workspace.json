@@ -41,16 +41,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Literature/faedah_180.md",
+                "file": "Literature/faedah_184.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "faedah_180"
+              "title": "faedah_184"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -189,7 +189,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Literature/faedah_180.md",
+                "file": "MOC/MOC Thufan.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,7 +203,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -213,17 +214,24 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "smart-lookup:Smart Lookup: Open lookup view": false,
+      "smart-connections:Smart Connections: Open random connection": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "36163a30adac5fa9",
+  "active": "f0f53fd548990bd8",
   "lastOpenFiles": [
+    "Literature/faedah_184.md",
+    "Literature/faedah_183.md",
     "MOC/MOC Thufan.md",
+    "Literature/faedah_182.md",
+    "Literature/faedah_180.md",
     "Literature/faedah_181.md",
     "Untitled 1.base",
     "Untitled 2.base",
     "Untitled.base",
-    "Literature/faedah_180.md",
     "Literature/faedah_26.md",
     "Literature/faedah_24.md",
     "Literature/faedah_23.md",
@@ -244,9 +252,6 @@
     "Literature/faedah_177.md",
     "Literature/faedah_176.md",
     "Literature/faedah_171.md",
-    "Literature/faedah_170.md",
-    "Literature/faedah_168.md",
-    "Literature/faedah_167_3.md",
     "MOC"
   ]
 }
