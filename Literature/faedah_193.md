@@ -1,0 +1,13 @@
+# Pemerintahan Yordania merupakan rezim Arab paling berbahaya dan katup pengaman entitas Zionis dari arah Timur dan pintu penguasaan otoritas wilayah kita dari sebelah Barat.
+
+وتأمل معي في النظام الأردني، فهو من أخطر الأنظمة العربية الحاكمة، ويعتبر صمام أمان للكيان الصهيوني من جهة الشرق، ومدخل للنفوذ الغربي في منطقتنا، وفي المئة سنة الأخيرة تغيرت غالب الأنظمة في الوطن العربي عدا النظام الأردني، بقي بأحجاره كما هو!!، ألا يعد هذا ملفتا؟!.
+
+إن نظرة سريعة في النشاة التاريخية للنظام الأردني والخيانات المتلاحقة والولاء للإنجليز والتعاون معهم ثم التعاون مع اليهود بعد ذلك، تنبئك بمدى خطورة هذا النظام على الإسلام والمنطقة، ثم حرصهم على سياسة تعظيم العائلة الحاكمة وتعبيد الناس لهم، وفرض العقوبات والملاحقات والرهاب على كل من يتعرض لمقام الملك ولو بالتلميح، وكل ذلك خوفا من يقظة الناس وتحركهم، ويأتي كل هذا في نفس الوقت الذي يهاجم فيه الدين والثوابت، وتغير المناهج، وتفرض الإفاقيات المخالفة للفطرة بمباركة وموافقة من النظام لتضييع المجتمع والتحكم فيه أكثر مما هو موجود. (ص ٢١٠)
+
+Mari kita perhatikan pemerintahan Yordania. Merupakan rezim Arab paling berbahaya dan katup pengaman entitas Zionis dari arah Timur dan pintu penguasaan otoritas wilayah kita dari sebelah Barat. Selama seratus tahun ini, mayoritas rezim Arab telah berganti kecuali rezim Yordan. Ia tetap bertahan dengan bebatuannya sebagaimana semula. Bukankah ini patut menarik perhatian kita?
+
+Menelisik kilas balik asal usul sejarah berdirinya rezim Yordan, rentetan pengkhianatannya, perwaliannya pada Inggris dan kerja sama dengannya diteruskan kerja sama dengan Yahudi menyingkap suatu informasi padamu betapa bahayanya rezim ini bagi Islam dan kawasan. Belum lagi keagresifan mereka memelihara politik keluarga kerajaan dan mamaksa rakyat menjadi hamba bagi mereka. Menerapkan hukuman, pemburuan dan terorisme kepada siapapun yang menyinggung raja meskipun dengan sindiran. Semua hal itu dilakukan karena takut kebangkitan dan gerakan perlawanan rakyat. Ditambah dengan waktu bersamaan itu, mereka menyerang agama dan prinsip-prinsipnya, merubah manhaj agama dan membuat pemaksaan kesepakatan-kesepakatan yang menyelisihi fitrah manusia serta persetujuan rezim guna merusak masyarakat dan menguasainya melebih yang sudah ada. (hal. 210)
+
+لن يجد حاميا مخلصا وعميلا وفيا أفضل من هذا النظام منذ قامت ما تسمى بدولة إسرائيل. (ص ٢١١)
+
+Tidak ditemukan pelindung yang tulus dan antek setia yang lebih baik dari rezim ini semenjak berdirinya yang disebut Negara Israel. (hal. 211)

@@ -1,0 +1,5 @@
+# Rezim Mesir merupakan mitra sejati bahkan terlibat langsung dalam blokade penduduk Gaza dan membuat mereka kelaparan.
+
+إن النظام المصري شريك حقيقي بل مباشر في حصار أهل غزة وتجويعهم، وإغلاق المنفذ البري الوحيد للقطاع من طرفهم وبإرادتهم، ومنع دخول شاحنات المساعدات حتى تكدست بعشرات الآلاف كمدن من الشاحنات، وفسدت حمولتها بعد ما يقارب سنتين من الإنتظار، وتم إتلافها ورميها في القمامة في الوقت الذي يحتاج فيه الغزي المسلم الى شربة ماء وكسرة خبز. (ص ٢١٣)
+
+Sesungguhnya rezim Mesir merupakan mitra sejati bahkan terlibat langsung dalam blokade penduduk Gaza dan membuat mereka kelaparan. Serta menutup satu-satunya jalur perlintasan darat dari arah Mesir dan dengan keingingan mereka. Mereka juga melarang masuknya truk-truk bantuan hingga menumpuk puluhan ribu unit seperti kota kontainer hingga isinya rusak setelah hampir dua tahun menunggu. Kemudian dibuang di pengelolaan sampah di saat warga Gaza muslim membutuhkan seteguk minuman dan secuil roti. (hal. 213)

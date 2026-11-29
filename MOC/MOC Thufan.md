@@ -219,6 +219,17 @@
 217. [[faedah_183]] - Sesungguhnya tujuan jihad adalah menegakkan ibadah.
 218. [[faedah_184]] - Barang siapa menegakkan jihad tetapi melalaikan ibadah maka ia telah berpegang pada wasilah dan meremehkan tujuan utama.
 219. [[faedah_185]] - Nasyid yang dapat menaikkan semangat mujahidin. 
-220. [[faedah_186]] - Jawaban membutuhkan ketegasan dan kejelasan darimu. Al-Quran tidak menjadikan suatu masalah untuk bisa ditawar diambil atau ditolak, tetapi menyajikannya dengan semua kejelasan tanpa keraguan maupun membingungkan.
-221. [[faedah_187]] - Mereka mampu membangun istana-istana megah dan membangun bumi dengan gedung-gedung meski demikian Al-Quran menamakan mereka dengan orang-orang yang berbuat kerusakan. 
+220. [[faedah_186]] - Al-Quran harus diterima tidak untuk didiskusikan mana yang sesuai atau ditolak.
+221. [[faedah_187]] - Kemajuan kebendaan disebut merusak jika tanpa iman.
 222. [[faedah_188]] - Kisah para Nabi dalam Al-Quran, andai kita ingin memberikan judul yang sesuai dengan benturan konflik dengan kaum mereka akan berjudul: Pergulatan antara manisfestasi kebendaan dengan prinsip-prinsip keagamaan.
+223. [[faedah_188_1]] - Kebudayaan meterialisme mengkultuskan kenikmatan duniawi yang instan. Sehingga kenikmatan akhirat terlupakan. Sehingga mencari kemewahan menjadi tujuan hidup. Penyebab hal itu disisi mereka karena mereka mengagungkan materi dan hilangnya ruh, iman pada perkara ghaib dan akhirat. Oleh itu; kebahagiaan, pola hidup santai nyaman dan sikap tidak melanggar hak orang lain berkaitan dengan pencapaian tingkat ekonomi seseorang.
+224. [[faedah_189]] - Iman adalah izzah sedangkan kekufuran dan kesyirikan merupakan perbuatan kejahatan.
+225. [[faedah_189_1]] - Bahwa Al-Quran adalah kitab mulia membangkitkan kemuliaan bagi siapa saja yang membacanya.
+226. [[faedah_190]] - Problematika masyarakat Barat.
+227. [[faedah_190_1]] - Andai bukan karena nubuwah, tidak akan ada di dunia ini ilmu yang bermanfaat dan amal shalih.
+228. [[faedah_191]] - Jangan percaya dengan keadilan dan hak-hak asasi manusia ala Barat.
+229. [[faedah_192]] - Pemerintah negara-negara Arab berperan mendukung penjajah. Maka kewajiban prioritas adalah menjatuhkan pemerintahan khianat tersebut.
+230. [[faedah_193]] - Pemerintahan Yordania merupakan rezim Arab paling berbahaya dan katup pengaman entitas Zionis dari arah Timur dan pintu penguasaan otoritas wilayah kita dari sebelah Barat.
+231. [[faedah_194]] - Dua bentuk penjajahan; langsung dan melalui antek rezim.
+232. [[faedah_195]] - Penduduk Mesir diberi musibah dengan keberadaan rezim diktaktor dan pemerintah yang zhalim silih berganti yang mengajarkan kepada rezim lain di negara-negara Arab metode kezhaliman, penindasan, penyiksaan dan penghilangan paksa serta memberikan perwalian dan ketundukan kepada penjajah asing.
+233. [[faedah_196]] - Rezim Mesir merupakan mitra sejati bahkan terlibat langsung dalam blokade penduduk Gaza dan membuat mereka kelaparan.

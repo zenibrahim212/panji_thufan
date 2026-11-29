@@ -1,0 +1,6 @@
+# Kebudayaan meterialisme mengkultuskan kenikmatan duniawi yang instan. Sehingga kenikmatan akhirat terlupakan. Sehingga mencari kemewahan menjadi tujuan hidup. Penyebab hal itu disisi mereka karena mereka mengagungkan materi dan hilangnya ruh, iman pada perkara ghaib dan akhirat. Oleh itu; kebahagiaan, pola hidup santai nyaman dan sikap tidak melanggar hak orang lain berkaitan dengan pencapaian tingkat ekonomi seseorang.
+
+
+نجد الحضارة المادية تقدس اللذات العاجلة، فأصبحت اللذة الأخروية منسية، وأصبح البحث عن الترف مقصدا للحياة، وسبب ذلك عندهم هو تضخيم المادة وغياب الروح والغيب والآخرة، وبالتالي فالسعادة والارتياح عندهم وعدم الاعتداء على حق الغير مرتبط بتحقيق مستوى رفاهية معين. (ص ٢٤٠)
+
+Kita mendapati bahwa kebudayaan meterialisme mengkultuskan kenikmatan duniawi yang instan. Sehingga kenikmatan akhirat terlupakan. Sehingga mencari kemewahan menjadi tujuan hidup. Penyebab hal itu disisi mereka karena mereka mengagungkan materi dan hilangnya ruh, iman pada perkara ghaib dan akhirat. Oleh itu; kebahagiaan, pola hidup santai nyaman dan sikap tidak melanggar hak orang lain berkaitan dengan pencapaian tingkat ekonomi seseorang. (hal. 240)   

@@ -1,4 +1,4 @@
-# Mereka mampu membangun istana-istana megah dan membangun bumi dengan gedung-gedung meski demikian Al-Quran menamakan mereka dengan orang-orang yang berbuat kerusakan. 
+# Kemajuan kebendaan disebut merusak jika tanpa iman.
 
 يبنون القصور الشاهقة ويعمرون الارض بالبنيان ومع ذلك يسميهم القران مفسدين ﴿تتخذون من سهولها قصورا وتنحتون الجبال بيوتا فاذكروا الاء الله ولا تعثوا في الارض مفسدين﴾ [الاعراف: 74]، نعم مفسدون، (ص ٢٠٥)
 
