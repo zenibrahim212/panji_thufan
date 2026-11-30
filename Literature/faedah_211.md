@@ -1,0 +1,6 @@
+# Wajib bagi kaum muslimin menjadi satu umat yang memiliki kekuatan pemukul di setiap negara. 
+
+وبالنظر في سلوك عدونا فإن عددا كبيرا من اليهود الصهاينة يعيشون في أمريكا وأوروبا، ويحركون اللوبي الصهيوني، ويقومون بمهمة التحريض والتحشيد وجمع الأموال لمصلحة الشعب اليهودي، وكثير منهم هم عناصر مدربة عاملة خارج الحدود في الملاحقات والإغتيالات وغير ذلك، وهذا يوجب علينا كأمة ممتدة ومنتشرة في أصقاع الأرض أن نسبقهم لذلك، وأن تكون لنا قوات ضاربة في كل مكان، فنحن أولى بذلك منهم، ولا يتصور أن تبقى غزة تقاتل لوحدها بلحمها الحي وجميع مكونات الأمة تتفرج من بعيد!! (ص ٢٢٢)
+
+Dengan mencermati prilaku musuh kita, sesungguhnya sejumlah besar Zionis Yahudi hidup di Amerika dan Eropa. Mereka menggerakkan lobi-lobi Zionis dan menjalankan agenda provokasi, penggalangan dan mengumpulkan dana untuk kemaslahatan bangsa Yahudi. Dan banyak dari mereka merupakan unsur-unsur terlatih yang beroperasi di luar negaranya dalam rangka melakukan pengejaran dan pembunuhan serta operasi lainnya. Karena itu, wajib bagi kita menjadi satu umat yang tersebar di mana-mana dan tinggal di berbagai negara untuk mendahului mereka. Kita harus memiliki kekuatan pemukul di setiap negara. Kita lebih berhak dari mereka. Tidak bisa dibayangkan membiarkan Gaza berperang sendiri dengan daging hidupnya sementara seluruh komponen umat hanya menonton dari kejauhan. (hal. 222)
+

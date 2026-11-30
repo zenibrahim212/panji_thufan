@@ -1,4 +1,4 @@
-# Tiga metode pembebasan ulama dari penjara.
+# Tiga metode pembebasan ulama dari penjara: Operasi penculikan pejabat tinggi, operasi raid dan eksekusi keluarga pejabat.
 
 طريق إخراج العلماء من السجون:
 ١. خطف الرهائن من كبار المسؤولين في حكومات الظلم ومبادلتهم، وإرغام الفجرة على إخراج العلماء.

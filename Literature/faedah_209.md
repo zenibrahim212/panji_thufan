@@ -1,0 +1,5 @@
+# Terowongan adalah taktik dan seni dari seni-seni perang menyesuaikan dengan karakter medan perang dan kepengecutan musuh dari perang konvensional. 
+
+خنادقنا وانفاقنا ليست جبنا يا جبناء، فميادين القتال تعرف صولتنا، ودباباتكم الثقيلة تعرف أحجامها الضئيلة عندما يعتليها مجاهدونا، أنفاقنا تكتيك وفن من فنون القتال اضطرتنا إليه طبيعة المعركة وجبنكم عن المواجهة المباشرة، أقول هذا حتى لا يضحك أحد على المسلمين ويهز ثقتهم بأنفسهم! (ص ٢٢٣-٢٢٤)
+
+Parit-parit pertahanan dan terowongan kami bukan suatu bentuk kepengecutan wahai para pengecut! Medan-medan perang mengetahui dahsyatnya serangan kami dan tank-tank kalian mengetahui betapa kecil dan lemah ketika mujahid kami menaikinya. Terowongan kami adalah taktik dan seni dari seni-seni perang yang memaksa kami menyesuaikan dengan karakter medan perang dan kepengecutan kalian dari perang konvensional. Aku katakan ini supaya tidak ada seorangpun menertawakan kaum muslimin dan menggoyahkan kepercayaan mereka. (hal. 223-224)

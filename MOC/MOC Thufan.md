@@ -218,14 +218,14 @@
 216. [[faedah_182]] - Hafalkan ilmu supaya ilmu tidak mati.
 217. [[faedah_183]] - Sesungguhnya tujuan jihad adalah menegakkan ibadah.
 218. [[faedah_184]] - Barang siapa menegakkan jihad tetapi melalaikan ibadah maka ia telah berpegang pada wasilah dan meremehkan tujuan utama.
-219. [[faedah_185]] - Nasyid yang dapat menaikkan semangat mujahidin. 
+219. [[faedah_185]] - Nasyid dapat menaikkan moril mujahidin. 
 220. [[faedah_186]] - Al-Quran harus diterima tidak untuk didiskusikan mana yang sesuai atau ditolak.
-221. [[faedah_187]] - Kemajuan kebendaan disebut merusak jika tanpa iman.
+221. [[faedah_187]] - Kemajuan kebendaan disebut oleh Al-Quran merusak jika tanpa dasar iman.
 222. [[faedah_188]] - Kisah para Nabi dalam Al-Quran, andai kita ingin memberikan judul yang sesuai dengan benturan konflik dengan kaum mereka akan berjudul: Pergulatan antara manisfestasi kebendaan dengan prinsip-prinsip keagamaan.
 223. [[faedah_188_1]] - Kebudayaan meterialisme mengkultuskan kenikmatan duniawi yang instan. Sehingga kenikmatan akhirat terlupakan. Sehingga mencari kemewahan menjadi tujuan hidup. Penyebab hal itu disisi mereka karena mereka mengagungkan materi dan hilangnya ruh, iman pada perkara ghaib dan akhirat. Oleh itu; kebahagiaan, pola hidup santai nyaman dan sikap tidak melanggar hak orang lain berkaitan dengan pencapaian tingkat ekonomi seseorang.
 224. [[faedah_189]] - Iman adalah izzah sedangkan kekufuran dan kesyirikan merupakan perbuatan kejahatan.
-225. [[faedah_189_1]] - Bahwa Al-Quran adalah kitab mulia membangkitkan kemuliaan bagi siapa saja yang membacanya.
-226. [[faedah_190]] - Problematika masyarakat Barat.
+225. [[faedah_189_1]] - Al-Quran adalah kitab mulia membangkitkan kemuliaan bagi siapa saja yang membacanya.
+226. [[faedah_190]] - Problematika masyarakat Barat yaitu masalah teologi, tidak memahami prinsip-prinsip keadilan, beraqidah paganisme, tidak mengenal Al-Quran dan kebebasan melakukan kebejatan dengan dukungan teknologi mutakhir.
 227. [[faedah_190_1]] - Andai bukan karena nubuwah, tidak akan ada di dunia ini ilmu yang bermanfaat dan amal shalih.
 228. [[faedah_191]] - Jangan percaya dengan keadilan dan hak-hak asasi manusia ala Barat.
 229. [[faedah_192]] - Pemerintah negara-negara Arab berperan mendukung penjajah. Maka kewajiban prioritas adalah menjatuhkan pemerintahan khianat tersebut.
@@ -239,8 +239,14 @@
 237. [[faedah_200]] - Operasi Thufan Al-Aqsha, telah memberanikan orang yang terzhalimi melawan kezhaliman dan memperjelas bahwa kaum yang lemah terzhalimi apabila dapat memanfaatkan momentum dapat menampar pelaku kezhaliman dengan tamparan yang keras. Dengannya ia merebut sebagian hak-haknya dan meletakkan fondasi setelahnya bagi generasi yang tidak akan diam dengan kehinaan dan perbudakan.
 238. [[faedah_201]] - Sesungguhnya memenjarakan ulama merupakan kejahatan besar secara syariat dan dunia yang tidak disetujui oleh adat istiadat, undang-undang dan keyakinan apapun. Sesungguhnya, pembungkaman ulama dari realitas kaum muslimin sungguh merupakan kerusakan dan perusakan paling besar. Merupakan metode paling ampuh untuk menyimpangkan agama, merubah nilai-nilai pemuda dan membalikkan firahnya.
 239. [[faedah_202]] - Membebaskan ulama dari penjara dan mengembalikan posisi mereka sebagai pemimpin umat merupakan kewajiban paling wajib.
-240. [[faedah_203]] - Tiga metode pembebasan ulama dari penjara.
-241. [[faedah_204]] - Beberapa langkah praktis menolong tawanan.
+240. [[faedah_203]] - Tiga metode pembebasan ulama dari penjara: Operasi penculikan pejabat tinggi, operasi raid dan eksekusi keluarga pejabat.
+241. [[faedah_204]] - Beberapa langkah praktis menolong tawanan yaitu memanfaatkan khutbah jumat untuk menyuarakan isu, demonstrasi, membongkar kejahatan sipir, membuat biografi pemimpin yang tertawan dan memperhatikan keluarga tawanan.
 242. [[faedah_205]] - Tidak ada iman bagi siapa yang tidak memperhatikan dan menolong tawanan.
 243. [[faedah_206]] - Netanyahu telah mencapai puncak kethaghutannya di muka bumi dan melakukan kerusakan yang sangat luas dan menyombongkan diri dengan cara yang belum pernah dilakukan siapa pun di zaman ini.
 244. [[faedah_207]] - Mujahidin Gaza adalah kekuatan terbesar sepanjang sejarah.
+245. [[faedah_208]] - Thaghut adalah hamba yang hanya berputar pada dirinya sendiri, dia tidak mengenal keagungan Allah, menyangka Allah terbang bersama burung atau duduk di awan tidak mengenal arsy dan kursi Allah.
+246. [[faedah_209]] - Terowongan adalah taktik dan seni dari seni-seni perang menyesuaikan dengan karakter medan perang dan kepengecutan musuh dari perang konvensional.
+247. [[faedah_209_1]] - Terowongan adalah harga dari izzah dan jihad fisabilillah serta janah yang dihadapannya semua hal menjadi ringan.
+248. [[faedah_210]] - Sesungguhnya merupakan pemuliaan syariat adalah memuliakan ulama 'amilin yang menjadi pendahulu kita dan memuliakan mujahidin yang mempertahankan kehormatan syariah, juru bicaranya, perwakilan biro politik serta selalu mendoakan mereka. Manusia yang paling membutuhkan doa agar Allah selalu memberi hidayah taufik dan kekuatan adalah ikhwan kita di biro politik.
+249. [[faedah_211]] - Wajib bagi kaum muslimin menjadi satu umat yang memiliki kekuatan pemukul di setiap negara. 
+250. [[faedah_212_1]] - Dakwah adalah aktivitas dalam segala situasi dan kondisi.

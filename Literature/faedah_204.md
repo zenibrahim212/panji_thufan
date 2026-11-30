@@ -1,4 +1,4 @@
-# Beberapa langkah praktis menolong tawanan.
+# Beberapa langkah praktis menolong tawanan yaitu memanfaatkan khutbah jumat untuk menyuarakan isu, demonstrasi, membongkar kejahatan sipir, membuat biografi pemimpin yang tertawan dan memperhatikan keluarga tawanan.
 
 بعض الخطوات العملية لنصرة الأسرى:
 ١. خطب جمعةٍ عن قضيتهم لتعريف وتحفيز الناس على العمل لفكاكهم.
