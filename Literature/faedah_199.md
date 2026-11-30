@@ -1,0 +1,5 @@
+# Jihad paling agung adalah seseorang berdiri dihadapan pemimpin yang zhalim, dia melarang dan memerintahkan. Sesungguhnya kalian memerlukan untuk kembali pada sikap berterus terang dengan Al-Quran di hadapan para thaghut sebagaimana sikap terus terang Ibnu Mas'ud radhiyallahu 'anhu. 
+
+واعلموا أن أعظم الجهاد رجل قام إلى إمام ظالم فنهاه وأمره، إنكم بحاجة إلى العودة للجهر بالقران بين الطغاة كما جهر به إبن مسعود رضي الله عنه، وكلما طال الأمد، كلما عسر التغيير ﴿وَلَقَدْ وَصَّيْنَا ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ مِن قَبْلِكُمْ وَإِيَّاكُمْ أَنِ ٱتَّقُوا۟ ٱللَّهَ﴾ (النساء: ١٣١). (ص ٢١٦)
+
+Ketahuilah, sesungguhnya jihad paling agung adalah seseorang berdiri dihadapan pemimpin yang zhalim, dia melarang dan memerintahkan. Sesungguhnya kalian memerlukan untuk kembali pada sikap berterus terang dengan Al-Quran di hadapan para thaghut sebagaimana sikap terus terang Ibnu Mas'ud radhiyallahu 'anhu. Dan semakin lama waktu berjalan semakin berat untuk melakukan perubahan. Allah ta'ala berfirman: "Dan sungguh Kami telah memerintahkan kepada orang-orang yang diberi kitab sebelum kamu dan (juga) kepada kamu; bertakwalah kepada Allah. " (hal. 216)

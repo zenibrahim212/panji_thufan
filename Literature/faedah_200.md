@@ -1,0 +1,5 @@
+# Operasi Thufan Al-Aqsha, telah memberanikan orang yang terzhalimi melawan kezhaliman dan memperjelas bahwa kaum yang lemah terzhalimi apabila dapat memanfaatkan momentum dapat menampar pelaku kezhaliman dengan tamparan yang keras. Dengannya ia merebut sebagian hak-haknya dan meletakkan fondasi setelahnya bagi generasi yang tidak akan diam dengan kehinaan dan perbudakan.
+
+إن عملية طوفان الأقصى، جرأت المظلوم على الظالم، وأبانت أن الضعيف المظلوم إذا استغل اللحظات الفارقة فسيصفع الظالم صفعة قوية، يسترد بها بعض حقوقه، ويؤسس بعده لجيل لا يسكت على الذل والاستعباد. (ص ٢١٨)
+
+Sesungguhnya operasi Thufan Al-Aqsha, telah memberanikan orang yang terzhalimi melawan kezhaliman dan memperjelas bahwa kaum yang lemah terzhalimi apabila dapat memanfaatkan momentum dapat menampar pelaku kezhaliman dengan tamparan yang keras. Dengannya ia merebut sebagian hak-haknya dan meletakkan fondasi setelahnya bagi generasi yang tidak akan diam dengan kehinaan dan perbudakan. (hal. 218)  

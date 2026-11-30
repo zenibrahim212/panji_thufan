@@ -1,0 +1,5 @@
+# Sekelompok kecil orang yang menguasai sebagian jazirah Arab hari ini jauh lebih keji dari kaum musyrikin Qurays.
+
+إن الثلة التي تحكم بعض بلاد الجزيرة العربية اليوم هي أسوء بكثير من مشركي قريش، فلا حكم بما أنزل الله، ولا نصرة للمؤمنين، مع تغيير لأنماط الحياة وقيمها، وإفساد يريدون بها أن تعيش المراة الخليجية بروح غربية أوروبية، وفوق كل هذا حبس وتغييب العلماء الصادقين. (ص ٢١٦)
+
+Sesungguhnya sekelompok kecil orang yang menguasai sebagian jazirah Arab hari ini jauh lebih keji dari kaum musyrikin Qurays. Mereka tidak menerapkan hukum berdasarkan apa yang Allah turunkan, tidak ada pembelaan kepada kaum mukminin disertai perubahan pada corak kehidupan dan prinsip-prinsipnya, melakukan perusakan yang dengannya mereka menghendaki wanita-wanita teluk hidup dengan jiwa Eropa-Arab. Dan lebih dari semua itu adalah pemenjaraan dan penghilangan para ulama yang jujur. (hal. 216)

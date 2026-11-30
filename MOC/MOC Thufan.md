@@ -233,3 +233,14 @@
 231. [[faedah_194]] - Dua bentuk penjajahan; langsung dan melalui antek rezim.
 232. [[faedah_195]] - Penduduk Mesir diberi musibah dengan keberadaan rezim diktaktor dan pemerintah yang zhalim silih berganti yang mengajarkan kepada rezim lain di negara-negara Arab metode kezhaliman, penindasan, penyiksaan dan penghilangan paksa serta memberikan perwalian dan ketundukan kepada penjajah asing.
 233. [[faedah_196]] - Rezim Mesir merupakan mitra sejati bahkan terlibat langsung dalam blokade penduduk Gaza dan membuat mereka kelaparan.
+234. [[faedah_197]] - Pemerintah otoritas Palestina hakikatnya adalah kemurtadan.
+235. [[faedah_198]] - Sekelompok kecil orang yang menguasai sebagian jazirah Arab hari ini jauh lebih keji dari kaum musyrikin Qurays.
+236. [[faedah_199]] - Jihad paling agung adalah seseorang berdiri dihadapan pemimpin yang zhalim, dia melarang dan memerintahkan. Sesungguhnya kalian memerlukan untuk kembali pada sikap berterus terang dengan Al-Quran di hadapan para thaghut sebagaimana sikap terus terang Ibnu Mas'ud radhiyallahu 'anhu. 
+237. [[faedah_200]] - Operasi Thufan Al-Aqsha, telah memberanikan orang yang terzhalimi melawan kezhaliman dan memperjelas bahwa kaum yang lemah terzhalimi apabila dapat memanfaatkan momentum dapat menampar pelaku kezhaliman dengan tamparan yang keras. Dengannya ia merebut sebagian hak-haknya dan meletakkan fondasi setelahnya bagi generasi yang tidak akan diam dengan kehinaan dan perbudakan.
+238. [[faedah_201]] - Sesungguhnya memenjarakan ulama merupakan kejahatan besar secara syariat dan dunia yang tidak disetujui oleh adat istiadat, undang-undang dan keyakinan apapun. Sesungguhnya, pembungkaman ulama dari realitas kaum muslimin sungguh merupakan kerusakan dan perusakan paling besar. Merupakan metode paling ampuh untuk menyimpangkan agama, merubah nilai-nilai pemuda dan membalikkan firahnya.
+239. [[faedah_202]] - Membebaskan ulama dari penjara dan mengembalikan posisi mereka sebagai pemimpin umat merupakan kewajiban paling wajib.
+240. [[faedah_203]] - Tiga metode pembebasan ulama dari penjara.
+241. [[faedah_204]] - Beberapa langkah praktis menolong tawanan.
+242. [[faedah_205]] - Tidak ada iman bagi siapa yang tidak memperhatikan dan menolong tawanan.
+243. [[faedah_206]] - Netanyahu telah mencapai puncak kethaghutannya di muka bumi dan melakukan kerusakan yang sangat luas dan menyombongkan diri dengan cara yang belum pernah dilakukan siapa pun di zaman ini.
+244. [[faedah_207]] - Mujahidin Gaza adalah kekuatan terbesar sepanjang sejarah.

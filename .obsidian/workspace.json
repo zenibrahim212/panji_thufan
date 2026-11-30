@@ -22,17 +22,31 @@
             }
           },
           {
+            "id": "c0888a2cfc070d0a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Literature/faedah_202.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "faedah_202"
+            }
+          },
+          {
             "id": "6fb9efcfa2ca9a75",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Literature/faedah_196.md",
+                "file": "Literature/faedah_207.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "faedah_196"
+              "title": "faedah_207"
             }
           }
         ]
@@ -199,14 +213,29 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "smart-lookup:Smart Lookup: Open lookup view": false,
+      "smart-connections:Smart Connections: Open random connection": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Toggle Footer Connections": false
     }
   },
   "active": "f0f53fd548990bd8",
   "lastOpenFiles": [
+    "Literature/faedah_207.md",
+    "Literature/faedah_206.md",
+    "MOC/MOC Thufan.md",
+    "Literature/faedah_205.md",
+    "Literature/faedah_204.md",
+    "Literature/faedah_202.md",
+    "Literature/faedah_203.md",
+    "Literature/faedah_201.md",
+    "Literature/faedah_200.md",
+    "Literature/faedah_199.md",
+    "Literature/faedah_198.md",
+    "Literature/faedah_197.md",
     "Literature/faedah_196.md",
     "Literature/faedah_195.md",
-    "MOC/MOC Thufan.md",
     "Literature/faedah_194.md",
     "Literature/faedah_193.md",
     "Literature/faedah_192.md",
@@ -219,20 +248,9 @@
     "Literature/faedah_188.md",
     "Literature/faedah_186.md",
     "Literature/faedah_187.md",
-    "Literature/faedah_185.md",
-    "Literature/faedah_184.md",
-    "Literature/faedah_183.md",
-    "Literature/faedah_182.md",
-    "Literature/faedah_180.md",
-    "Literature/faedah_181.md",
     "Untitled 1.base",
     "Untitled 2.base",
     "Untitled.base",
-    "Literature/faedah_26.md",
-    "Literature/faedah_24.md",
-    "Literature/faedah_23.md",
-    "Literature/faedah_14.md",
-    "Literature/faedah_12.md",
     "MOC"
   ]
 }

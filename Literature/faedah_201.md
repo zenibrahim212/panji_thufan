@@ -1,0 +1,5 @@
+# Sesungguhnya memenjarakan ulama merupakan kejahatan besar secara syariat dan dunia yang tidak disetujui oleh adat istiadat, undang-undang dan keyakinan apapun. Sesungguhnya, pembungkaman ulama dari realitas kaum muslimin sungguh merupakan kerusakan dan perusakan paling besar. Merupakan metode paling ampuh untuk menyimpangkan agama, merubah nilai-nilai pemuda dan membalikkan firahnya.
+
+إن حبس العلماء جريمة كبرى شرعية ودنيوية، لا يرضى بها عرف ولا قانون ولا معتقد، وإن تغييبهم عن واقع المسلمين لهو أعظم الفساد والإفساد، وهو أفضل طريقة لتمرير تحريف الدين وتغيير قيم الشعوب ونكس فطرتها. (ص ٢١٨)
+
+Sesungguhnya memenjarakan ulama merupakan kejahatan besar secara syariat dan dunia yang tidak disetujui oleh adat istiadat, undang-undang dan keyakinan apapun. Sesungguhnya, pembungkaman ulama dari realitas kaum muslimin sungguh merupakan kerusakan dan perusakan paling besar. Merupakan metode paling ampuh untuk menyimpangkan agama, merubah nilai-nilai pemuda dan membalikkan firahnya. (hal. 218)   
