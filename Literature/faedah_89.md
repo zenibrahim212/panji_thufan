@@ -16,4 +16,4 @@ Terdapat keyakinan yang keliru dikalangan aktivis agama Allah 'azza wa jalla, ya
 
 Sungguh banyak kaum muslimin yang telah memperdagangkan darah kita dan membangun eksistensi mereka di atas darah-darah anak cucu kita. Sepertiga dari syeikh yang menormalisasi dengan kebatilan mengadakan seminar-seminar keagamaan dengan tajuk (Thufan Taubat, Thufan Semangat). Aku tidak sedang mencela segala bentuk kerja keras, namun aku mempertanyakan: Apakah ini merupakan upaya untuk mengalihkan pemuda dari kewajiban waktu saat ini? Ataukah hal ini bagian dari pada idad bagi generasi umat? Allah lebih mengetahui apa yang ada dalam jiwa mereka, dan aku menyerahkan segala niat pada Allah. (hal. 235)
 
- #tajdid_dakwah
+ #fikih_dakwah 

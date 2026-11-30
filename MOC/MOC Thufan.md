@@ -250,3 +250,6 @@
 248. [[faedah_210]] - Sesungguhnya merupakan pemuliaan syariat adalah memuliakan ulama 'amilin yang menjadi pendahulu kita dan memuliakan mujahidin yang mempertahankan kehormatan syariah, juru bicaranya, perwakilan biro politik serta selalu mendoakan mereka. Manusia yang paling membutuhkan doa agar Allah selalu memberi hidayah taufik dan kekuatan adalah ikhwan kita di biro politik.
 249. [[faedah_211]] - Wajib bagi kaum muslimin menjadi satu umat yang memiliki kekuatan pemukul di setiap negara. 
 250. [[faedah_212_1]] - Dakwah adalah aktivitas dalam segala situasi dan kondisi.
+251. [[faedah_213]] - Tugas dai tidak terbatas pada waktu dan tempat. Manusia dalam sutuasi musibah dan perang lebih membutuhkan nasihat dan pengarahan. 
+252. [[faedah_214]] - Tema-tema dakwah dalam situasi musibah dan perang yaitu qadha dan qadar, hikmah musibah, mengajarkan fikih thaharah, shalat dan beberapa muamalah, taubat dan istighfar, ukhuwah fillah, bahaya kenifakan serta keutamaan jihad dan mati syahid.
+253. [[faedah_215]] - Jangan tinggalkan dakwah dan kematian terindah adalah mati dalam misi dakwah.
