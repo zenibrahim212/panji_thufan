@@ -1,0 +1,9 @@
+# Dua kelompok aktivis; pertama: Kelompok yang ingin mempertahankan kultur dan jabatan lama. Kedua: Kelompok yang melepaskan jubah dan jabatannya berkorban melayani masyarakat.
+
+فانقسم العاملون الى قسمين:
+١. قسم يريد أن يحافظ على الآلهة القديمة والألقاب السابقة كما هي، يريد أن يبقى بهالته وثوبه السابق، دون أن يتعب ودون أن يتسخ، وهذا لا يستقيم، لأن الميدان الآن يحتاج أن نغوص في الوحل والطين، لننجز شيئا مما نحن مكلفون به.
+٢. قسم أخر نزع لباسه القديم، وخلع كل الألقاب والنياشين، ونزل لميدان العمل ساعيا في حاجة الناس، رأيت بعضهم ببنطال ممزق يجري في خدمة الناس، وأخر اهترئ حذاؤه من كثرة مشيه في حاجة إخوانه، وثالث ملابسه وجسده مليء بالغبار، ينام على كرسيه وهو يسهر على إنجاز أمر ذي بال له علاقة بخدمة عيال الله... رأيت كيف تحمى الأمم وتنقذ الشعوب بفرد فذ من أبنائها! (ص ٢٣٠)
+
+Aktivis terbagi menjadi dua:
+1. Kelompok yang ingin mempertahankan kultur lama dan gelar serta jabatan sebelumnya sebagaimana adanya. Ia ingin tetap pada aura dan jubah lamanya tanpa ingin bersusah payah dan terkena kotoran. Sikap tersebut tidak benar, karena medan perjuangan sekarang menuntut kita menyelam ke dalam lumpur dan tanah liat supaya dapat menuntaskan apa yang dibebankan pada kita.
+2. Kelompok yang lain bersedia melepaskan jubah lamanya dan menanggalkan segala gelar dan tanda jasa. Ia turun ke medan amal bersegera memenuhi kebutuhan masyarakat. Aku melihat sebagian mereka mengenakan celana compang camping berlari melayani kebutuhan masyarakat. Yang lain sepatunya sobek karena banyak berjalan memenuhi kebutuhan saudaranya. Sedang orang yang ketiga, baju dan tubuhnya lusuh karena debu. Tertidur di atas kursi karena begadang menyelesaikan urusan yang berkaitan dengan khidmat pada orang-orang yang Allah memerintahkan menanggungnya. Aku menyaksikan bagaimana umat dipelihara dan masyarakat diselamatkan melalui seorang yang istimewa dari kalangan putra terbaik bangsa kita. (hal. 230)

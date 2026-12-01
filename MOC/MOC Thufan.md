@@ -257,3 +257,7 @@
 255. [[faedah_217]] - Sesungguhnya akhlak seseorang tersingkap ketika masa datangnya kesulitan-kesulitan berat.
 256. [[faedah_218]] - Pertempuran terakhir jarak dekat hanyalah slide singkat selesainya kehidupan menuju janah Allah.
 257. [[faedah_218_1]] - Sesungguhnya keberanian maju bertempur jauh lebih ringan daripada mahalnya harga menjadi tawanan musuh.
+258. [[faedah_219]] - Amal di medan dakwah dan memperbaiki negeri menjadi ibadah paling wajib ketika tidak ada kewajiban perang yang sedang berlangsung.
+259. [[faedah_220]] - Dua kelompok aktivis; pertama: Kelompok yang ingin mempertahankan kultur dan jabatan lama. Kedua: Kelompok yang melepaskan jubah dan jabatannya berkorban melayani masyarakat.
+260. [[faedah_221]] - Mujahidin Gaza adalah manusia paling menjaga 'ifah.
+261. [[faedah_222]] - Pasukan Israel adalah pasukan kosong dari akhlak. Tingkat pelecehan, pemerkosaan dan penyimpangan seksual di antara mereka telah mencapai rating yang sangat tinggi. Setiap kurun waktu terus terbongkar skandal-skandal amoral mereka di camp-camp pelatihan dan asrama sampai tingkat yang tidak diterima akal.

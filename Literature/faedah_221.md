@@ -1,0 +1,9 @@
+# Mujahidin Gaza adalah manusia paling menjaga 'ifah.
+
+لقد مضى على المقاتلين حتى وقت كتابة هذه الكلمات أربعمائة يوم، لم يروا فيها نساءهم، ولم يلتفتوا إلى شهواتهم!!، فهم بفضل الله أعف الناس سيرة وسريرة، ولم تسجل عليهم حادثة أخلاقية واحدة!!. (ص ٢٣١)
+
+Telah berlangsung bagi prajurit tempur selama 400 hari semenjak buku ini ditulis. Sama sekali tidak melihat istri-istri mereka dan memedulikan syahwat mereka. Dengan fadhilah Allah, mereka adalah manusia paling menjaga 'ifah secara biografi dan hati. Tidak ada rekam jejak kerusakan akhlak walaupun satu kasus. (hal. 231)
+
+جيشنا ليس ككل الجيوش، فنحن نقاتل لنحمي الأعراض، لا لنصل إليها، اننا جند الله، نخاف على طهارة إيماننا من نظرة عابرة، ونغض الأبصار عن الحرمات، ليحفظ الله لنا بصائرنا وأبصارنا في المعارك، فيا ايها الشاب المدمن لغرامياتك وشهوتك، لا بد من تصحيح المسار لبلوغ المراتب العالية، ولتخرج من قيدك وأسرك، وإلا ستظل رهينة عند نفسك وشهوتك حتى تقرر فك الرهن عنها والإنتصار عليها. (ص ٢٣٢)
+
+Pasukan kami tidak seperti pasukan lain. Kami berperang untuk melindungi kehormatan bukan untuk menjamahnya. Sesungguhnya kami adalah jundullah (tentara Allah), kami takut kesucian iman kita tercemari dengan pandangan yang melintas. Kami menundukkan pandangan dari perkara yang haram. Agar Allah menjaga ketajaman bashirah kami dan penglihatan kami dalam pertempuran. Maka wahai pemuda yang kecanduan asmara dan syahwat, wajib bagimu memperbaiki arah supaya sampai pada level tinggi, supaya engkau keluar dari belenggu dan ketertawanmu. Jika tidak, engkau akan tetap menjadi sandera bagi nafsu dan syahwatmu hingga engkau memutuskan untuk membebaskan dari sanderanya dan mengalahkannya. (hal. 232)
