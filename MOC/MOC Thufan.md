@@ -253,3 +253,7 @@
 251. [[faedah_213]] - Tugas dai tidak terbatas pada waktu dan tempat. Manusia dalam sutuasi musibah dan perang lebih membutuhkan nasihat dan pengarahan. 
 252. [[faedah_214]] - Tema-tema dakwah dalam situasi musibah dan perang yaitu qadha dan qadar, hikmah musibah, mengajarkan fikih thaharah, shalat dan beberapa muamalah, taubat dan istighfar, ukhuwah fillah, bahaya kenifakan serta keutamaan jihad dan mati syahid.
 253. [[faedah_215]] - Jangan tinggalkan dakwah dan kematian terindah adalah mati dalam misi dakwah.
+254. [[faedah_216]] - Persahabatan dengan orang-orang shalih dalah pemberian Allah teragung, kelembutan di zaman keterasingan, kenikmatan janah yang disegerakan di dunia dan kelanggengan cinta yang tak akan putus dengan kematian.
+255. [[faedah_217]] - Sesungguhnya akhlak seseorang tersingkap ketika masa datangnya kesulitan-kesulitan berat.
+256. [[faedah_218]] - Pertempuran terakhir jarak dekat hanyalah slide singkat selesainya kehidupan menuju janah Allah.
+257. [[faedah_218_1]] - Sesungguhnya keberanian maju bertempur jauh lebih ringan daripada mahalnya harga menjadi tawanan musuh.

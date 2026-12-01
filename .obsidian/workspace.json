@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "f0f53fd548990bd8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "MOC/MOC Thufan.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "MOC Thufan"
-            }
-          },
-          {
             "id": "d90e1a6fa36668bd",
             "type": "leaf",
             "state": {
@@ -36,35 +22,34 @@
             }
           },
           {
-            "id": "87b0a50d6dcdafde",
+            "id": "da1a4de6e43fba92",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Literature/faedah_212_1.md",
+                "file": "Literature/faedah_218.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "faedah_212_1"
+              "title": "faedah_218"
             }
           },
           {
-            "id": "b0fd621653a313fd",
+            "id": "ed6b02f9cc3011d7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Literature/faedah_213.md",
+                "file": "Literature/faedah_218_1.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "faedah_213"
+              "title": "faedah_218_1"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -98,7 +83,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#fikih_dakwah",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -122,8 +107,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -218,7 +202,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -237,9 +222,13 @@
   },
   "active": "d90e1a6fa36668bd",
   "lastOpenFiles": [
-    "Literature/faedah_212_1.md",
+    "Literature/faedah_218_1.md",
     "MOC/MOC Thufan.md",
+    "Literature/faedah_218.md",
+    "Literature/faedah_217.md",
+    "Literature/faedah_216.md",
     "Literature/faedah_213.md",
+    "Literature/faedah_212_1.md",
     "Literature/faedah_89.md",
     "Literature/faedah_88.md",
     "Literature/faedah_215.md",
@@ -259,10 +248,6 @@
     "Fleeting/Macam-macam cara membangun pemahaman fikih.md",
     "Literature/faedah_202.md",
     "Literature/faedah_209.md",
-    "Literature/faedah_209_1.md",
-    "Literature/faedah_207.md",
-    "Literature/faedah_206.md",
-    "Literature/faedah_205.md",
     "Untitled 1.base",
     "Untitled 2.base",
     "Untitled.base",
