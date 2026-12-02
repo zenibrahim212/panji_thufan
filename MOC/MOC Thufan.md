@@ -261,3 +261,8 @@
 259. [[faedah_220]] - Dua kelompok aktivis; pertama: Kelompok yang ingin mempertahankan kultur dan jabatan lama. Kedua: Kelompok yang melepaskan jubah dan jabatannya berkorban melayani masyarakat.
 260. [[faedah_221]] - Mujahidin Gaza adalah manusia paling menjaga 'ifah.
 261. [[faedah_222]] - Pasukan Israel adalah pasukan kosong dari akhlak. Tingkat pelecehan, pemerkosaan dan penyimpangan seksual di antara mereka telah mencapai rating yang sangat tinggi. Setiap kurun waktu terus terbongkar skandal-skandal amoral mereka di camp-camp pelatihan dan asrama sampai tingkat yang tidak diterima akal.
+262. [[faedah_223]] - Siapa yang mengikuti para penguasa (wulah) dan hakim (qudhah) dia adalah orang yang kotor.
+263. [[faedah_224]] - Perwira-perwira kita yang gugur di medan perang mereka adalah putra-putra terbaik umat.
+264. [[faedah_225]] - Banyak kaum muslimin yang memperdagangkan darah rakyat Gaza dan membangun eksistensi mereka di atas darah-darah anak cucu rakyat Gaza. 
+265. [[faedah_226]] - Tiga kelompok menyikapi operasi Thufan; melemahkan, membanggakan tetapi nihil konstribusi dan melecehkan.
+266. [[faedah_227]] - Ketamakan seseorang pada harta dan jabatan merusak agama seseorang, sebagaimana dua serigala lapar merusak kawanan domba jika serigala itu dilepas ke kawanan tersebut, bahkan ketamakannya bisa jauh lebih merusak.
