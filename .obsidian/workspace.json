@@ -22,7 +22,7 @@
             }
           },
           {
-            "id": "00ee0408fd6d7d37",
+            "id": "fc1e02475221cf26",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -33,6 +33,34 @@
               },
               "icon": "lucide-file",
               "title": "faedah_227"
+            }
+          },
+          {
+            "id": "c7486f0c624c04f9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Literature/faedah_230.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "faedah_230"
+            }
+          },
+          {
+            "id": "691c33519fff8fc8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Literature/faedah_230_1.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "faedah_230_1"
             }
           }
         ]
@@ -208,8 +236,16 @@
   },
   "active": "d90e1a6fa36668bd",
   "lastOpenFiles": [
-    "Literature/faedah_227.md",
+    "Literature/faedah_230_1.md",
     "MOC/MOC Thufan.md",
+    "Literature/faedah_230.md",
+    "Literature/faedah_227.md",
+    "Literature/faedah_229_2.md",
+    "Literature/faedah_229_1.md",
+    "Literature/faedah_229.md",
+    "Pasted image 20261208060237.png",
+    "Literature/faedah_228.md",
+    "Pasted image 20261208055109.png",
     "Literature/faedah_226.md",
     "Literature/faedah_119_2.md",
     "Literature/faedah_87.md",
@@ -229,12 +265,6 @@
     "Literature/faedah_218_1.md",
     "Literature/faedah_217.md",
     "Literature/faedah_216.md",
-    "Literature/faedah_213.md",
-    "Literature/faedah_212_1.md",
-    "Literature/faedah_88.md",
-    "Literature/faedah_215.md",
-    "Literature/faedah_214.md",
-    "Permanent/Refleksi Kitab Tahta Rayati Thufan atas Peristiwa Ponpes Hamalatul Quran Sukoharjo.md",
     "Untitled 1.base",
     "Untitled 2.base",
     "Untitled.base",

@@ -1,0 +1,5 @@
+# Jauhilah dari sikap terengah-engah mengikuti dunia karena hal itu merusak. Orang yang tamak pada harta dan kedudukan melebihi ambisinya pada dunia itu sendiri.
+
+إيّاك واللهث خلف الدنيا فإنها مفسدة، لقد رأيتُ من كان يحرص على المال والجاه أكثر من حرصه على الحياة، يترك الأخ أخاه، ويمنع عن الناس الماعون، ويكذب الكذبة لأجل اللقمة، ويحلف بالله كاذباً لأجل العاجل وينسى الآجل، يقطع الأرحام ويُكوِّم الطعام حتى يفسد، ولا يُطعمه لمن يحتاجه... كلُّ هذا لأجل الحرص على الدنيا! (ص ٢٣٦)
+
+Jauhilah engkau dari sikap terengah-engah mengikuti dunia karena hal itu merusak. Sungguh aku telah melihat orang yang tamak pada harta dan kedudukan melebihi ambisinya pada dunia itu sendiri. Dia tinggalkan saudara dan ikhwan, menghalangi manusia mendapat bantuan, berdusta demi secuil makanan, bersumpah atas nama Allah demi kepentingan sesaat dan melupakan akhirat, memutus silaturahmi, menumpuk makanan sampai rusak dan tidak memberi makanan kepada yang membutuhkan. Semua ini demi tamak pada dunia. (hal. 236) 

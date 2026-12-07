@@ -266,3 +266,9 @@
 264. [[faedah_225]] - Banyak kaum muslimin yang memperdagangkan darah rakyat Gaza dan membangun eksistensi mereka di atas darah-darah anak cucu rakyat Gaza. 
 265. [[faedah_226]] - Tiga kelompok menyikapi operasi Thufan; melemahkan, membanggakan tetapi nihil konstribusi dan melecehkan.
 266. [[faedah_227]] - Ketamakan seseorang pada harta dan jabatan merusak agama seseorang, sebagaimana dua serigala lapar merusak kawanan domba jika serigala itu dilepas ke kawanan tersebut, bahkan ketamakannya bisa jauh lebih merusak.
+267. [[faedah_228]] - Jauhilah dari sikap terengah-engah mengikuti dunia karena hal itu merusak. Orang yang tamak pada harta dan kedudukan melebihi ambisinya pada dunia itu sendiri.
+268. [[faedah_229]] - Orang yang berakal akan mengetahui bahwa ketamakan pada dunia mengurangi martabat manusia dan tidak akan membuat rizkinya bertambah.
+269. [[faedah_229_1]] - Kebanyakan tumbangnya akal sehat karena kalah bertempur melawan kilatan ambisi.
+270. [[faedah_229_2]] - Barang siapa yang ingin hidup merdeka sepanjang hari-hari hidupnya, janganlah memberi kesempatan ambisi mendiami dalam hatinya. Karena orang yang merdeka menjadi budak tatkala ia tamak sedangkan budak akan merdeka jika ia qanaah. 
+271. [[faedah_230]] - Orang yang rakus pada dunia di waktu musibah dan bencana adalah orang aneh. Tidak melihat kecuali pendapatnya sendiri dan tidak bertujuan kecuali pada dirinya sendiri.
+272. [[faedah_230_1]] - Ketamakan adalah kunci kelelahan dan tunggangan kepenatan.
