@@ -272,3 +272,9 @@
 270. [[faedah_229_2]] - Barang siapa yang ingin hidup merdeka sepanjang hari-hari hidupnya, janganlah memberi kesempatan ambisi mendiami dalam hatinya. Karena orang yang merdeka menjadi budak tatkala ia tamak sedangkan budak akan merdeka jika ia qanaah. 
 271. [[faedah_230]] - Orang yang rakus pada dunia di waktu musibah dan bencana adalah orang aneh. Tidak melihat kecuali pendapatnya sendiri dan tidak bertujuan kecuali pada dirinya sendiri.
 272. [[faedah_230_1]] - Ketamakan adalah kunci kelelahan dan tunggangan kepenatan.
+273. [[faedah_237]] - Barang siapa yang menginginkan qanaah, maka dia harus berusaha keras mencegah dirinya melakukan pemborosan dan pengeluaran sebisa mungkin. Dan hanya belanja sesuai dengan kebutuhan yang diperlukan. Maka dia qanaah dengan makanan apa yang ada, sedikit lauk-pauk, satu pakaian serta memantapkan jiwanya dengan hal tersebut. Jika ia memiliki tanggungan keluarga, diberikan haknya menurut kebutuhan yang diperlukan.
+274. [[faedah_238]] - Kepiawian manajemen pengeluaran merupakan separuh kehidupan. 
+275. [[faedah_239]] - Di antara perkara yang menyelematkan seserang adalah sikap proposional saat kaya maupun miskin.
+276. [[faedah_240]] - Apabila saat ini dimudahkan baginya apa yang mencukupinya, maka janganlah terlalu gelisah dengan masa depan. Perkara membantunya dalam hal tersebut dengan memendekkan angan-angan serta yakin bahwa rezekinya pasti akan mendatanginya. Hendaknya pula mengetahui bahwa setan menakut-nakutinya dengan kemiskinan.
+277. [[faedah_240_1]] - apa yang disisi Allah tidak diraih kecuali dengan menaati-Nya.
+278. [[faedah_241]] - Hendaknya mengetahui pada qanaah terdapat kemuliaan dan rasa kaya sedangkan pada kerakusan dan ketamakan terdapat kehinaan. 
