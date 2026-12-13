@@ -296,3 +296,9 @@
 294. [[faedah_257]] - Jangan meremehkan hutang dengan alasan perang dan jihad.
 295. [[faedah_258]] - Orang-orang shalih mensyaratkan pada teman safarnya untuk berkhidmat demi meraup pahala. 
 296. [[faedah_259]] - Seiring lamanya kebersamaan, kita perlu saling melayani dan membantu membawakan perlengkapan. Dalam hal ini manusia secara umum dan khususnya mujahidin terbagi menjadi dua: Pemilik keutamaan yang berkhidmat pada orang lain dan Orang yang ingin selalu dilayani.
+297. [[faedah_260]] - Mengamati dan tadabur pada atsar riwayat-riwayat bermanfaat bagi hati. Di dalamnya mengandung segudang manfaat dan barakah.
+298. [[faedah_261]] - Melazimi istikharah dalam semua keputusan membuahkan barakah agung.
+299. [[faedah_262]] - Maksud istikharah sebagai permintaan kebaikan dari Allah atas setiap langkah dan beradab dengan takdir Allah. 
+300. [[faedah_262_1]] - Kedudukan tinggi tidak akan dicapai oleh orang-orang yang suka berangan-angan saja.
+301. [[faedah_263]] - Kepemimpinan dalam agama tidak akan dicapai kecuali setelah bala, sabar dan yakin.
+302. [[faedah_264]] - Merupakan adab mendoakan guru dan ulama di tengah pertempuran sebagai wujud terima kasih atas tarbiyah mereka.

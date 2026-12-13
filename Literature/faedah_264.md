@@ -1,0 +1,8 @@
+# Merupakan adab mendoakan guru dan ulama di tengah pertempuran sebagai wujud terima kasih atas tarbiyah mereka.
+
+يقول أحد تلاميذ الإمام أحمد: كنا في غزو الروم فرأيت أحد المجاهدين يضرب العلج الكافر بيده، ويقول: اللهم اجعلها في صحيفة الإمام أحمد.
+بعض المجاهدين يدعون لبعض العلماء، ويدعون الله في المعركة أن يتقبل من مشايخهم جهدهم، أحدهم قال لي: أنا حسنة من حسنات الشيخ فلان، وآخر يدعو الله قائلا: اللهم اجعلها في صحيفة شيخي فلان، وثالث يقول: العالم الفلاني تربينا على دروسه والمبادئ التي غرسها فينا عظيمة، فاللهم أشركه معنا في الأجر، ولكم ذكرنا علماء السجون. (ص ٢٤٧)
+
+Berkata salah satu murid imam Ahmad: Kami dalam salah satu ekspedisi perang melawan Romawi, kemudian aku melihat salah seorang mujahidin menyerang perajurit kafir dengan tangannya sambil berdoa: Allahuma jadikan serangan ini dalam catatan amal kebaikan imam Ahmad.
+
+Sebagian mujahidin mendoakan beberapa ulama, mendoakan kepada Allah di tengah peperangan agar Allah menerima kesungguhan guru-guru mereka. Salah seorang dari mereka berkata padaku: Aku adalah hasil dari syeikh fulan. Sedangkan yang lainnya berdoa kepada Allah: Allahuma jadikan amalan ini menjadi pahala kebaikan bagi guruku fulan. Sedang orang ketiga berkata: Guruku fulan telah mentarbiyah kami dengan pelajaran dan prinsip-prinsip yang ia tanamkan pada kami sangat agung, maka Allahuma, ikutsertakanlah ia dalam pahala amal yang kami kerjakan. Dan betapa sering kami menyebut ulama yang dipenjara.
