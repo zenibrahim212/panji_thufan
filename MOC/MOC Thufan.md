@@ -278,3 +278,21 @@
 276. [[faedah_240]] - Apabila saat ini dimudahkan baginya apa yang mencukupinya, maka janganlah terlalu gelisah dengan masa depan. Perkara membantunya dalam hal tersebut dengan memendekkan angan-angan serta yakin bahwa rezekinya pasti akan mendatanginya. Hendaknya pula mengetahui bahwa setan menakut-nakutinya dengan kemiskinan.
 277. [[faedah_240_1]] - apa yang disisi Allah tidak diraih kecuali dengan menaati-Nya.
 278. [[faedah_241]] - Hendaknya mengetahui pada qanaah terdapat kemuliaan dan rasa kaya sedangkan pada kerakusan dan ketamakan terdapat kehinaan. 
+279. [[faedah_242]] - Tidaklah ada dalam sifat qanaah itu kecuali bersabar pada perkara syubhat dan berlebih-lebihan dalam segala hala, disertai mengharap pahala akhirat.
+280. [[faedah_243]] - Barang siapa yang tidak mengutamakan dirinya dari pada hawa nafsunya, dia adalah seorang yang lemah akal dan lemah iman.
+281. [[faedah_244]] - Obat tamak sebagaimana resep Ibnu Qudamah rahimahullah dalam Minhajul Qashidin
+282. [[faedah_245]] - Mukhtashar Minhajul Qashidin termasuk kitab paling berharga dan karya-karya pilihan terbaik. Sudah sepatutnya penuntut ilmu menelaahnya secara mendalam.
+283. [[faedah_246]] - Sesungguhnya jiwa yang terbiasa berubah-ubah warna dan berganti-ganti wajah akan mudah melakukan tipu daya pada perintah Allah dengan menghalalkan yang haram.
+284. [[faedah_247]] - Jiwa akan tersingkap di medan perang.
+285. [[faedah_248]] - Musibah-musibah dan peperangan menyingkap mana hamba yang benar-benar berafiliasi kepada Rabb-Nya dan mana penyusup yang sekadar mengaku berafiliasi.
+286. [[faedah_249]] - Kemewahan dan berfoya-foya bencana berbahaya, dan apabila menjadi kehidupan di suatu masyarakat hal itu akan merusak dan menghancurkannya.
+287. [[faedah_250]] - Tidak ada perbedaan antara orang yang menghalalkan segala sesuatu dengan penyembah berhala.
+288. [[faedah_251]] - Dusta yang diada-adakan manakah yang lebih besar dari engkau sesuka hati memilih waktu mana yang digunakan untuk mematuhi apa yang telah ditetapkan atasmu oleh Rabb semesta alam dan waktu yang engkau gunakan untuk melepaskan diri dari perintah dan larangan?
+289. [[faedah_252]] - Syariat kita bukan syariat yang ghaib (tidak terlihat). Melainkan syariat yang telah memanejemen pertempuran terdahsyat di dunia pada hari muhajirin tidak memiliki apapun kecuali tenda dan unta. Sesungguhnya syariat yang mengatur siyasah umat di hari kaum muslimin kelaparan di zaman Umar bin Khaththab radhiyallahu 'anhu adalah syariat yang sama pula yang telah mengatur siyasat di hari mereka membangun peradaban Andalus.
+290. [[faedah_253]] - Jangan sampai para buzzer dan agen yang menghalalkan yang haram membodohi kita, atau memprovokasi bahwa kita berhak menuntut sesuatu pada Allah atas sebab bala yang menimpa kita.
+291. [[faedah_254]] - Rabb kita adalah Maha Pengatur yang tidak ditanya apa yang Dia dilakukan, yang memberi dan yang menahan, menjadikan siapa saja memiliki anak dan menjadikan mandul siapa saja yang dikehendaki. Oleh karena itu menghadapkan diri kepada Allah bersamaan turunnya bala merupakan ibadah cinta yang ikhlas.
+292. [[faedah_255]] - Ibadah yang dilakukan saat lapang kadang tercampuri oleh kepentingan yang menguntungkan. Karena engkau beribadah pada Allah di saat Dia membahagiakanmu dan menganugerahimu. 
+293. [[faedah_256]] - Merupakan kesempurnaan peribadatan, engkau tidak menentukan kapan waktu-waktu pembenanan syariat serta kapan waktu mulainya bala dan kapan berakhirnya.
+294. [[faedah_257]] - Jangan meremehkan hutang dengan alasan perang dan jihad.
+295. [[faedah_258]] - Orang-orang shalih mensyaratkan pada teman safarnya untuk berkhidmat demi meraup pahala. 
+296. [[faedah_259]] - Seiring lamanya kebersamaan, kita perlu saling melayani dan membantu membawakan perlengkapan. Dalam hal ini manusia secara umum dan khususnya mujahidin terbagi menjadi dua: Pemilik keutamaan yang berkhidmat pada orang lain dan Orang yang ingin selalu dilayani.

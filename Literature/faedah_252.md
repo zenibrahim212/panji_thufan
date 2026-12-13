@@ -1,0 +1,5 @@
+# Syariat kita bukan syariat yang ghaib (tidak terlihat). Melainkan syariat yang telah memanejemen pertempuran terdahsyat di dunia pada hari muhajirin tidak memiliki apapun kecuali tenda dan unta. Sesungguhnya syariat yang mengatur siyasah umat di hari kaum muslimin kelaparan di zaman Umar bin Khaththab radhiyallahu 'anhu adalah syariat yang sama pula yang telah mengatur siyasat di hari mereka membangun peradaban Andalus.
+
+شريعتنا ليست شريعة غاب، بل شريعتنا أدارت أعظم معارك الدنيا يوم أن كان المهاجرون لا يملكون إلا الخيمة والناقة، وإن الشريعة التي ساست الأمة يوم جاع المسلمون في زمن عمر بن الخطاب رضي الله عنه، هي ذاتها التي ساستهم يوم بنوا حضارة الأندلس!! (٢٤١)
+
+Syariat kita bukan syariat yang ghaib (tidak terlihat). Melainkan syariat yang telah memanejemen pertempuran terdahsyat di dunia pada hari muhajirin tidak memiliki apapun kecuali tenda dan unta. Sesungguhnya syariat yang mengatur siyasah umat di hari kaum muslimin kelaparan di zaman Umar bin Khaththab radhiyallahu 'anhu adalah syariat yang sama pula yang telah mengatur siyasat di hari mereka membangun peradaban Andalus. (hal. 241) 
