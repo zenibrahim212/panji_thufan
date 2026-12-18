@@ -20,34 +20,6 @@
               "icon": "lucide-file",
               "title": "MOC Thufan"
             }
-          },
-          {
-            "id": "de7192d9821fc9bb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Literature/faedah_264.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "faedah_264"
-            }
-          },
-          {
-            "id": "fd1b13e883757a7f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Literature/faedah_264_1.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "faedah_264_1"
-            }
           }
         ]
       }
@@ -222,10 +194,11 @@
   },
   "active": "d90e1a6fa36668bd",
   "lastOpenFiles": [
-    "Literature/faedah_264.md",
     "Literature/faedah_264_1.md",
-    "Literature/faedah_263.md",
+    "Literature/faedah_264.md",
+    "file:/home/zen/Documents/RTTB/Surat surat/Proposal OTA/Terbaru/ketentuan_ota.md",
     "MOC/MOC Thufan.md",
+    "Literature/faedah_263.md",
     "Literature/faedah_262_1.md",
     "Literature/faedah_261.md",
     "Literature/faedah_262.md",
@@ -247,7 +220,6 @@
     "Literature/faedah_245.md",
     "Literature/faedah_244.md",
     "Literature/faedah_241.md",
-    "Literature/faedah_240.md",
     "Pasted image 20261208060237.png",
     "Pasted image 20261208055109.png",
     "Pasted image 20261202182904.png",
