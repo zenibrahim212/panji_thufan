@@ -1,0 +1,5 @@
+# Tahajud telah disandingkan dengan kebangkitan umat.
+
+لقد قرن التهجد بقيامة الأمة {يَا أَيُّهَا الْمُدَّثِّرُ} (المدثر: ١)، {يَا أَيُّهَا الْمُزَّمِّلُ} (المزمل: ١)، قم، فقام سيدي رسول الله صلى الله عليه وسلم قومةً عجبت منها الدنيا، لقد قضى سبع مئة يوم خارج المدينة في أسفار الدعوة والجهاد، وعمره قد جاوز الخامسة والخمسين!! وأنت لا زلت ثقيل الدم واللحم! (ص ٢٥٠)
+
+Tahajud telah disandingkan dengan kebangkitan umat. Allah ta'ala berfirman: "Wahai orang yang berselimut." (Al-Mudatsir: 1) dan firman Allah: "Wahai orang yang berselimut." (Al-Muzamil: 1). Bangun lalu shalatlah! Maka Sayidi Rasulullah shallallahu 'alaihi wassalam bangkit dengan upaya yang membuat dunia kagum. Sungguh beliau menghabiskan 700 hari di luar Madinah dalam ekspedisi dakwah dan jihad padahal usianya saat itu telah melampaui 55 tahun!! Sedang engkau masih berat jiwa dan lemakmu! (hal. 250) 

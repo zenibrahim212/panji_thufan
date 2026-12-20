@@ -1,0 +1,5 @@
+# Al-Quran akan menjadi hujah bagi qari' dan makmum apabila tidak menolong mushtad'afin (orang-orang lemah) di Gaza.
+
+ستمرُّ عليهم كلُّ الآيات المكتوبة المُنَزَّلة وتشهد عليهم جميعاً، القارئ والسامع، ستُقيم عليهم الحجة، ولن ترحمهم ... إلّا إذا تابوا وأصلحوا واعتصموا وأخلصوا دينهم لله، لله وليس للمَلِك ولا العباءة المزركشة ولا المايك الذهبي ولا الفنادق المرفهة ولا الرواتب العالية. (ص ٢٥١)
+
+Setiap ayat yang tertulis yang diturunkan akan bersaksi atas mereka semua; qari' dan pendengar. Akan ditegakkan atas mereka hujah dan mereka tidak akan dikasihahi. Kecuali apabila mereka bertaubat, memperbaiki diri, berpegang teguh dan mengikhlaskan ketaatan mereka pada Allah. Kepada Allah bukan kepada raja, bukan kepada jubah yang berhias berkilauan, bukan pada mikrofon emas, bukan pada hotel berbintang mewah dan bukan pula pada gaji tinggi. (hal. 251)

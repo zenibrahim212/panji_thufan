@@ -1,0 +1,9 @@
+# Islam tidak hanya sebatas sikap ketundukan, shalat dengan tenang di masjid disertai panjangnya sujud. Hal itu merupakan kerahiban yang Allah telah mencela kepada nasrani tatkala mereka meyakini hubungan dengan Allah seperti ini.
+
+لا تظنُّ أنَّ الإسلام مجرد خضوع وصلاةٍ ساكنةٍ في المسجد وتطويلٍ للسجود، فهذه رهبانيةٌ قد ذمَّ الله النصارى لمّا اعتقدوا أنَّ العلاقة معه هكذا، فقال: ﴿وَرَهْبَانِيَّةً ابْتَدَعُوهَا مَا كَتَبْنَاهَا عَلَيْهِمْ﴾ (الحديد: ٢٧). (ص ٢٥٦)
+
+Jangan engkau menyangka Islam hanya sebatas sikap ketundukan, shalat dengan tenang di masjid disertai panjangnya sujud. Hal itu merupakan kerahiban yang Allah telah mencela kepada nasrani tatkala mereka meyakini hubungan dengan Allah seperti ini. Allah berfirman: "Dan mereka mengada-adakan rahbaniyyah padahal kami tidak mewajibkannya kepada." (Al-Hadid: 57) (hal. 256)
+
+فالإسلام ليس رهبانيةً في صومعةٍ من الصوامع، وليس محصوراً في زاويةٍ من زوايا المساجد، الإسلام يُحرّك الدنيا كلّها، يُحرّك الأمّة نحو القتال، نحو نزف الدماء، يُحرّك الأمة نحو تكسير أحجار النظام العالمي الجائر، ولن تشقّ الأمة لنفسها طريقاً بالصمت والهدوء، لن تشقّ طريقها إلا بعد أن تُقدّم لله تبارك وتعالى. (ص ٢٥٦)
+
+Islam bukanlah kerahiban yang diam dalam pertapaan, bukan pula terbatas di sudut-sudut masjid. Islam menggerakkan dunia seluruhnya, menggerakkan umat menuju pertempuran, menuju tumpahkan darah. Islam menggerakkan umat memecahkan batu-batu tatanan dunia yang zhalim. Umat ini sekali-kali tidak akan meretas bagi dirinya sendiri jalan untuk diam dan kalem. Tidak akan mampu meretas jalannya kecuali setelah berkorban untuk Allah tabaraka wa ta'ala. (hal. 256)
