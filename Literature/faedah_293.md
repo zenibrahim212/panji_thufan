@@ -1,0 +1,5 @@
+# Betapa besar kebutuhan kita mengenal dan memperkenalkan manusia pada Rasulullah shallallahu 'alaihi wassalam dan menautkan semesta dengan manhaj dan sirahnya. Sehingga semesta mendapat barakah dari ittiba' (mengikuti) Nabi yang mulia ini.
+
+ما أحوجنا لأن نتعرف ونُعَرِّف الناس على رسول الله صلى الله عليه وسلم ونربط العالمين بمنهجه وسيرته، فيُرحموا ببركة اتباع هذا النبي الكريم، ﴿وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ﴾ (الأنبياء: ١٠٧). (ص ٢٦٦)
+
+Betapa besar kebutuhan kita mengenal dan memperkenalkan manusia pada Rasulullah shallallahu 'alaihi wassalam dan menautkan semesta dengan manhaj dan sirahnya. Sehingga semesta mendapat barakah dari ittiba' (mengikuti) Nabi yang mulia ini. Allah berfirman: "Dan tiadalah Kami mengutus kamu, melainkan untuk (menjadi) rahmat bagi semesta alam." (Al-Anbiya: 107). (Hal. 266)

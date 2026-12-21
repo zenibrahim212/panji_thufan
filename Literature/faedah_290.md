@@ -1,0 +1,5 @@
+# Allah mengajarkan pada kita bahwa basa basi dalam seputar makna Islam dan iman semata tidak akan mencetak seorang muslim maupun mukmin. Serta menempatkan kita dihadapan hakikat bahwa kebodohan disertai keselamatan fitrah lebih baik bagi kita dan lebih lurus dari pada ilmu yang disertai dengan sikap yang berbalik.
+
+وعلمتنا أن الدندنة حول معاني الإسلام والإيمان وحدها لا تصنع مسلما ولا مؤمنا، ووضعتنا أمام حقيقة أن الجهل مع سلامة الفطرة خير لنا وأرشد من العلم مع انتكاسها. (ص ٢٦٥)
+
+Allah mengajarkan pada kita bahwa basa basi dalam seputar makna Islam dan iman semata tidak akan mencetak seorang muslim maupun mukmin. Serta menempatkan kita dihadapan hakikat bahwa kebodohan disertai keselamatan fitrah lebih baik bagi kita dan lebih lurus dari pada ilmu yang disertai dengan penyimpangan yang berbalik. (hal. 265)

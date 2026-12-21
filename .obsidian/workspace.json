@@ -20,6 +20,90 @@
               "icon": "lucide-file",
               "title": "MOC Thufan"
             }
+          },
+          {
+            "id": "820e64f9f8522f7a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Literature/faedah_293.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "faedah_293"
+            }
+          },
+          {
+            "id": "5e0cf6209c9cc04d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Literature/faedah_294.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "faedah_294"
+            }
+          },
+          {
+            "id": "2a8e13152743b79b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Literature/faedah_295.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "faedah_295"
+            }
+          },
+          {
+            "id": "f4419f059105697a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Literature/faedah_296.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "faedah_296"
+            }
+          },
+          {
+            "id": "d0614d39d74be5e1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Literature/faedah_297.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "faedah_297"
+            }
+          },
+          {
+            "id": "b48015e57bb73d1b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Literature/faedah_300.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "faedah_300"
+            }
           }
         ]
       }
@@ -55,7 +139,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "يتفاخرون",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -194,33 +278,35 @@
   },
   "active": "9369ebd1f359f99f",
   "lastOpenFiles": [
+    "Literature/faedah_300.md",
+    "MOC/MOC Thufan.md",
+    "Literature/faedah_297.md",
+    "Literature/faedah_296.md",
+    "Literature/faedah_295.md",
+    "Literature/faedah_294.md",
+    "Literature/faedah_293.md",
+    "Literature/faedah_292.md",
+    "Literature/faedah_291.md",
+    "Literature/faedah_290_1.md",
+    "Literature/faedah_290.md",
+    "Literature/faedah_289.md",
+    "Literature/faedah_288_1.md",
+    "Literature/faedah_288.md",
+    "Literature/faedah_287.md",
+    "Literature/faedah_286.md",
+    "Pasted image 20261221095748.png",
+    "Pasted image 20261221095503.png",
+    "Literature/faedah_285_1.md",
+    "Literature/faedah_285.md",
+    "Literature/faedah_284.md",
+    "Literature/faedah_01_1.md",
     "Literature/faedah_283_2.md",
     "Literature/faedah_283_1.md",
-    "MOC/MOC Thufan.md",
     "Literature/faedah_283.md",
     "Pasted image 20261221063719.png",
     "Literature/faedah_282_1.md",
     "Literature/faedah_282.md",
     "Literature/faedah_281.md",
-    "Literature/faedah_280.md",
-    "Literature/faedah_279.md",
-    "Literature/faedah_278.md",
-    "Literature/faedah_277.md",
-    "Literature/faedah_276.md",
-    "Literature/faedah_275.md",
-    "Literature/faedah_ 274.md",
-    "Literature/faedah_273_1.md",
-    "Literature/faedah_273.md",
-    "Literature/faedah_272_3.md",
-    "Literature/faedah_272_2.md",
-    "Literature/faedah_272.md",
-    "Literature/faedah_271.md",
-    "Literature/faedah_272_1.md",
-    "Literature/faedah_270.md",
-    "Literature/faedah_269.md",
-    "Literature/faedah_268_1.md",
-    "Literature/faedah_268.md",
-    "Literature/faedah_267_1.md",
     "Pasted image 20261208060237.png",
     "Pasted image 20261208055109.png",
     "Pasted image 20261202182904.png",
