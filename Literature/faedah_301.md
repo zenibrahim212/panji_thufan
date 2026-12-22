@@ -1,0 +1,5 @@
+# Konstitusi dan metodologi yang digariskan Muhammad shallallahu 'alaihi wassalam telah memperbaiki kepemimpinan manusia disetiap bidang setelah bumi mengalami kerusakan, kehidupan menjadi keruh, kepemimpinan membusuk dan manusia menelan kepahitan akibat busuknya pemikiran serta perilaku di masa itu.
+
+إنَّ الدُّستور والمنهج الذي أرساه محمد صلى الله عليه وسلم قد أصلح قيادة البشرية في كل المجالات بعد ما فسدتْ الأرض، وأَسَنَتْ الحياة، وتَعَفَّنتْ القيادات، وذاقتْ البشرية الويلات من عفن الأفكار والسلوك حينئذ. (ص ٢٦٩)
+
+Sesungguhnya konstitusi dan metodologi yang digariskan Muhammad shallallahu 'alaihi wassalam telah memperbaiki kepemimpinan manusia disetiap bidang setelah bumi mengalami kerusakan, kehidupan menjadi keruh, kepemimpinan membusuk dan manusia menelan kepahitan akibat busuknya pemikiran serta perilaku di masa itu. (hal. 269)
