@@ -1,0 +1,5 @@
+# Tanggung jawab perempuan itu agung serta amanah yang besar; Dialah yang mentarbiyah dan memproduksi untuk kita perwira-perwira mujahidin khususnya di zaman ini yang tersebar kelembekan dan perkara-perkara remeh. Maka bentengilah kalian dengan ilmu dan keteguhan serta perindahlah semaian wahai umahat generasi.
+
+مسؤولية المرأة عظيمة، وأمانتها جليلة، فهي من تُربّي وتُخرِّج لنا الأبطال المجاهدين، وخاصة في هذا الزمن الذي انتشرت فيه الميوعة والتفاهة، فحصّنّ أنفسكن بالعلم والثبات، وأحسِنّ الغرس يا أمهات الجيل. (ص ٢٧٢)
+
+Tanggung jawab perempuan itu agung serta amanah yang besar; Dialah yang mentarbiyah dan memproduksi untuk kita perwira-perwira mujahidin khususnya di zaman ini yang tersebar kelembekan dan perkara-perkara remeh. Maka bentengilah kalian dengan ilmu dan keteguhan serta perindahlah semaian wahai umahat generasi. (hal. 272) 

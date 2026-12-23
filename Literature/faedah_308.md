@@ -1,0 +1,5 @@
+# Nasihat kepada mereka yang dibebani tugas menjaga pos benteng Al-Quran; hendaknya ikhlas kemudian ikhlas. Karena tugas tersebut berpahala agung dan amanah agung. Hendaknya ia menyadari bahwa dirinya adalah pihak yang dipercaya menjaga generasi dan agama mereka. Hendaknya terlebih dahulu mengawasi akhlak mereka sendiri sebelum akhlak murid-muridnya. 
+
+ونصيحتي لمن كُلِّف بهذا الثغر أن يُخلِص ثم يُخلِص، لأنَّ الأجر عظيم والأمانة عظيمة، وليعلم أنه مستأمنٌ على الجيل ودينهم، وليرقب سلوكه قبل سلوكهم، وأسأل الله أن يوفق القائمين على هذا الثغر العظيم. (ص ٢٧٤)
+
+Nasihatku kepada mereka yang dibebani tugas menjaga pos benteng Al-Quran; hendaknya ikhlas kemudian ikhlas. Karena tugas tersebut berpahala agung dan amanah agung. Hendaknya ia menyadari bahwa dirinya adalah pihak yang dipercaya menjaga generasi dan agama mereka. Hendaknya terlebih dahulu mengawasi akhlak mereka sendiri sebelum akhlak murid-muridnya. Aku memohon kepada agar Allah senantiasa memberi taufik kepada para pengelola pos ini yang agung. (hal. 274)

@@ -1,0 +1,7 @@
+# Sesungguhnya dari perkara berjaga-jaga di benteng umat Islam yang agung di zaman ini adalah fokus mewujudkan perkemahan-perkemahan generasi Al-Quran dan tarbawi yang bertujuan mentarbiyah generasi, meningkatkan kemampuan mereka, membentengi dan mempersiapkan mereka khususnya di masa libur dan waktu luang sekolah. Ditengah maraknya pengetahuan kedangkalan yang disebarkan oleh musuh-musuh kita untuk ditanamkan pada putra-putra umat melalui berbagai macam cara dan sarana. Tidak diragukan lagi bahwa mewujudkan proyek semacam ini membutuhkan kesungguhan dan keletihan fi sabilillah.
+
+إنَّ من الثغور العظيمة في هذا الزمن العكوفُ على إنجاح مخيمات الجيل القرآنية والتربوية، التي تهدف إلى تربية الجيل والارتقاء به وتحصينه وإعداده، وخاصةً في فترات الإجازات والفراغ عند الطلاب، وفي ظل انتشار ثقافة التفاهة التي يسعى أعداؤنا لترسيخها بين أبناء الأمة بشتى السبل والوسائل.
+
+ولا شكَّ أنَّ إنجاح مثل هذه المناشط يحتاج إلى جهدٍ ونصبٍ في سبيل الله. (ص ٢٧٤)
+
+Sesungguhnya dari perkara berjaga-jaga di benteng umat Islam yang agung di zaman ini adalah fokus mewujudkan perkemahan-perkemahan generasi Al-Quran dan tarbawi yang bertujuan mentarbiyah generasi, meningkatkan kemampuan mereka, membentengi dan mempersiapkan mereka khususnya di masa libur dan waktu luang sekolah. Ditengah maraknya pengetahuan kedangkalan yang disebarkan oleh musuh-musuh kita untuk ditanamkan pada putra-putra umat melalui berbagai macam cara dan sarana. Tidak diragukan lagi bahwa mewujudkan proyek semacam ini membutuhkan kesungguhan dan keletihan fi sabilillah. (hal. 274) 

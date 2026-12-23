@@ -22,48 +22,91 @@
             }
           },
           {
-            "id": "a2fa83a63e6fe66c",
+            "id": "4f009f5233a803d0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Literature/faedah_301.md",
+                "file": "Literature/faedah_303.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "faedah_301"
+              "title": "faedah_303"
             }
           },
           {
-            "id": "eec151522c583294",
+            "id": "7b6d0dd3a9c5e1d2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Literature/faedah_302.md",
+                "file": "Literature/faedah_304_1.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "faedah_302"
+              "title": "faedah_304_1"
             }
           },
           {
-            "id": "1cea7aa15468dd0a",
+            "id": "4ff7b39da1728837",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Literature/faedah_302_1.md",
+                "file": "Literature/faedah_305.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "faedah_302_1"
+              "title": "faedah_305"
+            }
+          },
+          {
+            "id": "c5c373429962de3a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Literature/faedah_306.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "faedah_306"
+            }
+          },
+          {
+            "id": "86495c764fa248bc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Literature/faedah_307.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "faedah_307"
+            }
+          },
+          {
+            "id": "ec58382e77c79d95",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Literature/faedah_308.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "faedah_308"
             }
           }
-        ]
+        ],
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -234,10 +277,18 @@
       "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "9369ebd1f359f99f",
+  "active": "ec58382e77c79d95",
   "lastOpenFiles": [
-    "Literature/faedah_302_1.md",
+    "Literature/faedah_307.md",
     "MOC/MOC Thufan.md",
+    "Literature/faedah_308.md",
+    "Literature/faedah_306.md",
+    "Literature/faedah_305.md",
+    "Literature/faedah_304_1.md",
+    "Literature/faedah_304.md",
+    "Literature/faedah_303.md",
+    "Literature/faedah_302_2.md",
+    "Literature/faedah_302_1.md",
     "Literature/faedah_302.md",
     "Literature/faedah_301.md",
     "Literature/faedah_300.md",
@@ -254,16 +305,8 @@
     "Literature/faedah_288_1.md",
     "Literature/faedah_288.md",
     "Literature/faedah_287.md",
-    "Literature/faedah_286.md",
     "Pasted image 20261221095748.png",
     "Pasted image 20261221095503.png",
-    "Literature/faedah_285_1.md",
-    "Literature/faedah_285.md",
-    "Literature/faedah_284.md",
-    "Literature/faedah_01_1.md",
-    "Literature/faedah_283_2.md",
-    "Literature/faedah_283_1.md",
-    "Literature/faedah_283.md",
     "Pasted image 20261221063719.png",
     "Pasted image 20261208060237.png",
     "Pasted image 20261208055109.png",
