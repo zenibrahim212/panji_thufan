@@ -1,0 +1,9 @@
+# Menempuh sebab-sebab hukumnya wajib dan usaha seseorang mencari rizki bagi keluarga, anak dan orang tuanya terpuji secara syariah bahkan termasuk menempuh fisabilillah. Tidaklah tercela jika seorang laki-laki tampak kusut lusuh dalam upaya mencari nafkah bagi keluarganya, justru itu kewibawaan, agama dan akhlak yang baik.
+
+الأخذ بالأسباب واجب، وسعي الإنسان في رزق أهله وولده وأبويه محمود شرعا، بل هو سعي في سبيل الله، ولا يعاب أن يرى الرجل أشعث أغبر في حمله لمتاع أهله، بل هو مروءة وديانة وخلق طيب. وفي الحديث: (مر على النبي صلى الله عليه وسلم رجل، فرأى أصحاب النبي صلى الله عليه وسلم من جلده ونشاطه ما أعجبهم، فقالوا: يا رسول الله، لو كان هذا في سبيل الله، فقال رسول الله صلى الله عليه وسلم: إن كان خرج يسعى على ولده صغارا فهو في سبيل الله، وإن خرج يسعى على أبوين شيخين كبيرين فهو في سبيل الله، وإن كان يسعى على نفسه يعفها فهو في سبيل الله).
+
+(ص ٢٨٠-٢٨١)
+
+Menempuh sebab-sebab hukumnya wajib dan usaha seseorang mencari rizki bagi keluarga, anak dan orang tuanya terpuji secara syariah bahkan termasuk menempuh fisabilillah. Tidaklah tercela jika seorang laki-laki tampak kusut lusuh dalam upaya mencari nafkah bagi keluarganya, justru itu kewibawaan, agama dan akhlak yang baik. 
+
+Dan dalam hadis disebutkan: "Pernah lewat di hadapan Nabi shallallahu 'alaihi wassalam seorang laki-laki, lalu para sahabat Nabi shallallahu 'alaihi wassalam melihat ketangguhan dan semangatnya yang membuat mereka kagum. Mereka pun berkata: 'Wahai Rasulullah, seandainya dia ini berada di jalan Allah.' Maka Rasulullah shallallahu 'alaihi wassalam bersabda: 'Jika ia keluar bekerja untuk menafkahi anaknya yang masih kecil, maka itu di jalan Allah; dan jika ia keluar bekerja untuk menafkahi kedua orang tuanya yang sudah lanjut usia, maka itu di jalan Allah. Dan jika ia keluar berusaha untuk dirinya sendiri agar menjaga kehormatan dirinya, maka ia berada di jalan Allah." (hal. 280-281 dengan ringkasan)

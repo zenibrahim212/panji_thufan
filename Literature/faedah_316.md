@@ -1,0 +1,5 @@
+# Kelaparan yang kami tanggung dan yang ditanggung oleh aktivis agama di setiap zaman dan tempat merupakan masa tarbiyah penting. Buahnya bukan supaya kita kikir rakus mengejar rezeki kesana kemari. Melainkan buahnya adalah mengarahkan pandangan pada Allah pemberi nikmat bukan mengarahkan pada nikmat itu sendiri serta mendermakan sesuap makanan bagi siapa yang membutuhkan. 
+
+المجاعة التي خضناها ويخوضها العاملون لدينهم في كل زمان ومكان هي فترة تربوية مهمة، وليست ثمرتها أن نصبح بخلاء حريصين على كل رزق هنا أو هناك، بل ثمرتها في توجيه النظر للمنعم لا للنعمة، وفي بذل اللقمة لمن يريدها، وسبحان من أشبعنا بعد جوع..! (ص ٢٨٠)
+
+Kelaparan yang kami tanggung dan yang ditanggung oleh aktivis agama di setiap zaman dan tempat merupakan masa tarbiyah penting. Buahnya bukan supaya kita kikir rakus mengejar rezeki kesana kemari. Melainkan buahnya adalah mengarahkan pandangan pada Allah pemberi nikmat bukan mengarahkan pada nikmat itu sendiri serta mendermakan sesuap makanan bagi siapa yang membutuhkan. Maha suci dzat yang telah mengenyangkan kami setelah kelaparan. (hal. 280)
